@@ -8,3 +8,9 @@
 
 * Address Points
     * Nationwide(ish): [National Address Database (Dept. of Transportation)](https://www.transportation.gov/gis/national-address-database/national-address-database-0)
+
+* Mississippi
+    * [Mississippi Automated Resource Information System](https://www.maris.state.ms.us/)
+
+* New Jersey
+    * [New Jersey Geographic Information Network](http://njogis-newjersey.opendata.arcgis.com/)
